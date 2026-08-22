@@ -9,7 +9,7 @@ Itens do BackLog
 
 [1. Diagrama de Casos de Uso](https://github.com/diegodiaskand/uni4lifetimes/issues/1)
 
-2. Especificação de Casos de Uso
+[2. Requisitos do Sistemas](https://github.com/diegodiaskand/uni4lifetimes/issues/2)
 
 **# Cerimônias da Sprint**
 
