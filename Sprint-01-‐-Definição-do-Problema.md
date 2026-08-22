@@ -6,6 +6,7 @@ Itens do BackLog
 1. Especificação de casos de uso
 
 **# Principais Artefatos Gerados**
+
 [1. Diagrama de Casos de Uso](https://github.com/diegodiaskand/uni4lifetimes/issues/1)
 2. Especificação de Casos de Uso
 
