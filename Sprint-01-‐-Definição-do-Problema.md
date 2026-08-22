@@ -8,6 +8,7 @@ Itens do BackLog
 **# Principais Artefatos Gerados**
 
 [1. Diagrama de Casos de Uso](https://github.com/diegodiaskand/uni4lifetimes/issues/1)
+
 2. Especificação de Casos de Uso
 
 **# Cerimônias da Sprint**
