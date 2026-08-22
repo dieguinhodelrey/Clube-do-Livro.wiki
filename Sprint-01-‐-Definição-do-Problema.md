@@ -1,7 +1,7 @@
 **# Objetivo**
 1. Identificação das principais funcionalidades do sistema.
 
-[Itens do Backloog](url)
+Itens do BackLog
 1. Diagrama de Caso de Uso
 1. Especificação de casos de uso
 
