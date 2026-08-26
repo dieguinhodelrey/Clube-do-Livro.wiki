@@ -5,6 +5,6 @@ Como representar a visão estática (estrutural) do projeto de um software?
 
 **Principais Artefatos Entregaveis**
 
-[Diagrama de Classe]() 
+[5. Diagrama de Classe]() 
 
-[Diagrama de Sequência]()
+[6. Diagrama de Sequência]()
