@@ -13,7 +13,7 @@ Itens do BackLog
 
 [3. Histórias de Usuários](https://github.com/diegodiaskand/uni4lifetimes/issues/2)
 
-[4. Personas](https://github.com/diegodiaskand/uni4lifetimes/issues/2)
+[4. Personas](https://github.com/diegodiaskand/uni4lifetimes/issues/3)
 
 **# Cerimônias da Sprint**
 
