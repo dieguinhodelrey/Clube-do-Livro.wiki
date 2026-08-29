@@ -5,8 +5,11 @@ Projeto: Uni4Read — Clube do Livro da Unisinos
 Integrantes da Equipe:
 
 Cristiana Fagundes Gonçalves — Desenvolvedora Full Stack
+
 Diego Dias — Scrum Master / Web Designer / Documentação
+
 Leonardo Flores Castanheiro da Silva — Desenvolvedor Full Stack
+
 Vinicius Rodenbush — Web Designer / Documentação
 
 Team Charter: TODO
