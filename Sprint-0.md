@@ -1,19 +1,22 @@
-Nome da Equipe
 Uni4LifeTimes
 
-Integrantes da Equipe
-Cristiana Fagundes Gonçalves - Desenvolvedora FullStack
-Diego Dias - Scrum Master / UX design
-Leonardo Flores Castanheiro da Silva - Desenvolvedora FullStack
+Projeto: Uni4Read — Clube do Livro da Unisinos
 
-Team Charter
-TODO
+Integrantes da Equipe:
 
-Descrição do Problema: 
+Cristiana Fagundes Gonçalves — Desenvolvedora Full Stack
+Diego Dias — Scrum Master / Web Designer / Documentação
+Leonardo Flores Castanheiro da Silva — Desenvolvedor Full Stack
+Vinicius Rodenbush — Web Designer / Documentação
 
-O Uni4Life é um projeto de rede social universitária desenvolvido anteriormente para a Unisinos, porém encontra-se desatualizado, abandonado e desenvolvido em uma linguagem legada. O projeto propõe sua refatoração completa, reaproveitando apenas a ideia original, com reconstrução do sistema, atualização tecnológica e reformulação do UX/UI, buscando transformar a aplicação em uma solução moderna e adequada às necessidades dos universitários.
+Team Charter: TODO
+
+Descrição do Problema
+
+A comunidade acadêmica da Unisinos possui estudantes interessados em literatura e em compartilhar suas experiências de leitura, mas não conta com um espaço específico para interação entre leitores.
+
+O Uni4Read propõe um clube do livro online da Unisinos, com características de rede social, permitindo que os usuários compartilhem suas leituras, publiquem resumos e reviews, comentem e curtam publicações, sigam outros leitores, indiquem livros e acompanhem o que seus amigos estão lendo.
 
 Product Vision
-TODO
-Lean Canvas
-TODO
+
+Para estudantes e leitores da Unisinos que desejam compartilhar suas experiências literárias, o Uni4Read é uma plataforma social de leitura que permite acompanhar leituras, trocar opiniões e descobrir novos livros dentro da comunidade acadêmica.
