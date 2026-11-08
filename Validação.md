@@ -24,3 +24,8 @@ Antes das alterações, os 6 testes existentes do backend passaram com `.\mvnw.c
 - Os oito testes de sessão continuaram passando.
 
 A validação das demais tarefas será adicionada após sua execução.
+
+
+## Exclusão confirmada — #27
+
+Três testes de integração passaram para autenticação, propriedade e preservação do catálogo e de outras leituras. No navegador, cancelar manteve o registro; uma falha simulada exibiu erro e preservou o card; confirmar removeu apenas a própria leitura. Dois cliques rápidos enviaram somente um DELETE. Os oito testes de sessão continuaram passando.
