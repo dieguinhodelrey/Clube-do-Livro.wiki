@@ -48,3 +48,8 @@ Quatro testes de integração passaram: remoção de espaços nas extremidades, 
 ## Modal de registro — #34
 
 Conferidos no navegador: título/autor só com espaços; falha 500 no catálogo; falha 500 ao salvar a leitura; preservação dos campos e dos cards; nova tentativa; dois envios no mesmo instante gerando um POST de livro e um de leitura. Registro em Lendo e Lidos manteve a seção e fechou/limpou o modal somente após sucesso. Sintaxe válida e os oito testes de sessão passaram.
+
+
+## Conclusão e avaliação — #26
+
+Quatro testes de integração passaram: conclusão sem nota e rejeição do retorno; notas 1 e 5 e remoção; rejeição de 0, 6, 1.5 e nota em Lendo sem alterar dados; alteração por outra conta (403) e sem sessão (401). No navegador, a escolha não salva pôde voltar a Lendo. Falha 500 preservou escolha, nota e cards; dois cliques enviaram um PATCH. Concluir removeu o card de Lendo; a leitura apareceu em Lidos com a nota correta, pôde ficar sem avaliação e não permitiu retorno. Sintaxe válida e oito testes de sessão passaram.
