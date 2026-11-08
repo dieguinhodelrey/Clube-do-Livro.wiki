@@ -58,3 +58,8 @@ Quatro testes de integração passaram: conclusão sem nota e rejeição do reto
 ## Registro integrado — #24
 
 Alice registrou Lendo e Lido e pôde avaliar/remover a nota em Lidos. Bruno entrou com uma lista Lendo vazia e registrou O HOBBIT, reutilizando O Hobbit sem modificar seus dados. A consulta /feed/mine retornou somente sua leitura; o Feed exibiu leituras de Alice e Bruno. Os cenários de falha e envio repetido estão na validação da #34.
+
+
+## Cards, telas pequenas e recuperação — #32
+
+Nove testes Node passaram. Cinco cards foram comparados aos dados reais da API: nome, livro/autor, status, nota, contadores, capa/iniciais e ações só do dono. Em larguras 1440, 390 e 320 não houve transbordamento horizontal; botões de reação mediram ao menos 44×44 px, inclusive com título/autor longos. Modais couberam em 320×640 e imagens de Lidos carregaram. Foram conferidos o carregamento, Lidos vazio e recuperação por Tentar novamente após erros 500 de sessão e lista, sem perder o filtro. A navegação mantém somente as três seções do MVP.
