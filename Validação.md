@@ -75,3 +75,10 @@ Dois testes cobrem catálogo vazio (200 com []) e preenchido com id/title/author
 A suíte completa passou: **40 testes, zero falhas, zero erros e nenhum teste ignorado**. Inclui os seis testes originais e as coberturas de catálogo, Feed/listas, propriedade, conclusão, notas, exclusão e validação de entradas.
 
 Oito novos cenários verificam autenticação e cookies em transações reais, com contas independentes e removidas ao final: cadastro, duplicidade e entradas inválidas, login/me, credenciais incorretas, rotação/rejeição de refresh antigo, cookies ausentes/inválidos/expirados, logout e conta desabilitada. Três cenários cobrem inclusão/troca/remoção de reações, seleção por conta e exclusão com reações preservando outro registro e o catálogo. Os onze testes novos também passaram numa execução selecionada anterior.
+
+
+## Origens, cookies e integração — #39
+
+Quatro testes CORS passaram: métodos/cabeçalhos e credenciais nas duas origens padrão, autenticação/refresh/logout com respostas CORS, rejeição de origens não aprovadas e de método/cabeçalho não permitido. A configuração existente foi preservada, sem liberar *.
+
+No navegador real, tanto localhost:5500 quanto 127.0.0.1:5500 permitiram login, restauração após recarga, registro, PATCH com nota, DELETE e logout. Catálogo e leituras anteriores foram preservados; acesso protegido após logout voltou ao login. O guia [Como executar](Como-executar) explica portas, branches, servidor estático, cookies e FRONTEND_ORIGINS.
