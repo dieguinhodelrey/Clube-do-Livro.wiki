@@ -63,3 +63,8 @@ Alice registrou Lendo e Lido e pôde avaliar/remover a nota em Lidos. Bruno entr
 ## Cards, telas pequenas e recuperação — #32
 
 Nove testes Node passaram. Cinco cards foram comparados aos dados reais da API: nome, livro/autor, status, nota, contadores, capa/iniciais e ações só do dono. Em larguras 1440, 390 e 320 não houve transbordamento horizontal; botões de reação mediram ao menos 44×44 px, inclusive com título/autor longos. Modais couberam em 320×640 e imagens de Lidos carregaram. Foram conferidos o carregamento, Lidos vazio e recuperação por Tentar novamente após erros 500 de sessão e lista, sem perder o filtro. A navegação mantém somente as três seções do MVP.
+
+
+## Consulta pública do catálogo — #35
+
+Dois testes cobrem catálogo vazio (200 com []) e preenchido com id/title/author, igual para Alice, Bruno e sem token. Os quatro testes de registro/reutilização também passaram. No navegador, GET /api/books sem credenciais retornou 200 com os três campos corretos. O contrato e o uso sem seletor foram publicados no [Guia da API](Guia-da-API).
