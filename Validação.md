@@ -38,3 +38,8 @@ No navegador, dois cliques enviaram um POST. Inclusão, remoção e troca mantiv
 ## Entradas e erros da API — #30
 
 Os seis testes de validação e os sete testes anteriores de listas e exclusão passaram (13 no total). Entradas vazias, status/identificadores inválidos, JSON malformado e notas fora da faixa ou fracionárias são rejeitados. /auth/me sem token retorna 401 em JSON, não erro interno. No navegador com a API real foram conferidos 400 para livro inválido e nota 1.5, 404 para livro inexistente e consulta de identidade autenticada.
+
+
+## Catálogo e registro de leitura — #36
+
+Quatro testes de integração passaram: remoção de espaços nas extremidades, reutilização sem mudar título/autor, mesmo título com outro autor e leitura associada ao livro reutilizado. Também passaram os seis testes de entradas da API. No navegador com a API real, dois cadastros de O Hobbit com espaços e variação de maiúsculas retornaram o mesmo identificador e mantiveram a grafia original. O catálogo permaneceu com um livro e a leitura foi ligada a ele.
