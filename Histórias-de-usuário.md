@@ -70,3 +70,6 @@ Não inclui amizades, edição de título ou autor, exclusão global de livros, 
 - [Guia da API](Guia-da-API)
 - [Como executar](Como-executar)
 - [Validação](Valida%C3%A7%C3%A3o)
+
+
+[Página inicial](Home) · [Guia de uso](Guia-de-uso) · [Personas](Personas) · [Casos de uso](Casos-de-uso) · [Diagramas](Diagramas)
