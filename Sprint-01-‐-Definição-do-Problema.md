@@ -1,3 +1,5 @@
+> Esta página registra uma etapa anterior do projeto. Ela preserva o trabalho acadêmico, mas suas descrições de funcionalidades não definem a entrega atual. Consulte a [página inicial](Home), o [escopo da entrega](Escopo-da-entrega) e os [requisitos e regras](Requisitos-e-regras).
+
 ## Objetivo
 
 A Sprint 01 teve como objetivo aprofundar a compreensão do problema identificado na Sprint 0, buscando entender os principais perfis de usuários, suas necessidades e os fluxos de interação esperados no **Uni4Read**.
