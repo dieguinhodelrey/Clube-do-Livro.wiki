@@ -1,3 +1,5 @@
+> Esta página registra uma etapa anterior do projeto. Ela preserva o trabalho acadêmico, mas suas descrições de funcionalidades não definem a entrega atual. Consulte a [página inicial](Home), o [escopo da entrega](Escopo-da-entrega) e os [requisitos e regras](Requisitos-e-regras).
+
 ## Projeto
 
 **Uni4Read — Clube do Livro da Unisinos**
