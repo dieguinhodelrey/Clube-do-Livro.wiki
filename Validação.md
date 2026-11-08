@@ -43,3 +43,8 @@ Os seis testes de validação e os sete testes anteriores de listas e exclusão 
 ## Catálogo e registro de leitura — #36
 
 Quatro testes de integração passaram: remoção de espaços nas extremidades, reutilização sem mudar título/autor, mesmo título com outro autor e leitura associada ao livro reutilizado. Também passaram os seis testes de entradas da API. No navegador com a API real, dois cadastros de O Hobbit com espaços e variação de maiúsculas retornaram o mesmo identificador e mantiveram a grafia original. O catálogo permaneceu com um livro e a leitura foi ligada a ele.
+
+
+## Modal de registro — #34
+
+Conferidos no navegador: título/autor só com espaços; falha 500 no catálogo; falha 500 ao salvar a leitura; preservação dos campos e dos cards; nova tentativa; dois envios no mesmo instante gerando um POST de livro e um de leitura. Registro em Lendo e Lidos manteve a seção e fechou/limpou o modal somente após sucesso. Sintaxe válida e os oito testes de sessão passaram.
