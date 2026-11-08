@@ -1,6 +1,6 @@
 # Histórias de usuário
 
-Estas histórias descrevem o que as pessoas devem conseguir fazer no Uni4Read. São requisitos da entrega, não uma declaração de que todos os fluxos já foram testados.
+Estas histórias descrevem o uso do Uni4Read na entrega.
 
 ## 1. Criar conta, entrar e sair
 Quero usar uma conta própria para registrar minhas leituras.
@@ -12,13 +12,13 @@ Quero usar uma conta própria para registrar minhas leituras.
 Quero registrar um livro que estou lendo ou já li.
 - Informo título, autor e o status Lendo ou Lido.
 - O aplicativo cria ou reutiliza o livro no catálogo compartilhado e registra a leitura na minha conta.
-- A forma de selecionar um livro existente ainda será decidida antes de alterar o modal.
+- O modal usa título e autor e faz a reutilização automaticamente, sem seletor de livros.
 
-## 3. Consultar o catálogo
-Quero consultar os livros disponíveis para registrar uma leitura.
-- Cada livro apresenta título e autor.
-- Consultar o catálogo não altera nem revela listas pessoais de outras contas.
-- Capas geradas são suficientes para esta entrega. O catálogo não exige uma tela própria.
+## 3. Reutilizar o catálogo compartilhado
+Quero aproveitar um livro já cadastrado, sem criar outra cópia no catálogo.
+- O mesmo título e autor reutilizam o livro, ignorando espaços nas extremidades e diferenças de maiúsculas.
+- Os dados do livro existente são preservados e minha leitura continua separada das outras contas.
+- Não há tela de catálogo ou seleção manual nesta entrega; a consulta pública está disponível pela API.
 
 ## 4. Acompanhar o Feed
 Quero ver o que a comunidade está lendo e concluiu.
@@ -43,6 +43,7 @@ Quero dar uma nota a um livro que já li.
 - A nota é opcional e não é necessária para concluir a leitura.
 - Somente o dono pode avaliar seu registro Lido, com um número inteiro de 1 a 5.
 - Uma leitura em andamento não tem nota.
+- Posso alterar a nota ou escolher Sem avaliação para removê-la.
 
 ## 8. Excluir uma leitura
 Quero remover uma leitura que não desejo manter na minha lista.
@@ -63,11 +64,9 @@ Quero saber quando o aplicativo está carregando, quando não há conteúdo e qu
 - Falhas ao salvar preservam os dados preenchidos sempre que for possível corrigir ou repetir a operação.
 
 ## Limites da entrega
-Não inclui amizades, edição de título ou autor, exclusão global de livros, imagens reais ou persistência entre reinicializações. O banco H2 é temporário. A exibição de data nos cards ainda será decidida.
+Não inclui amizades, edição de título ou autor, exclusão global de livros, imagens reais ou persistência entre reinicializações. O banco H2 é temporário. Os cards não mostram data.
 
-## Acompanhamento
-- [Publicação destas histórias](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/4)
-- [Escopo da entrega](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/40)
-- [Requisitos e regras](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/2)
-- [Testes da API](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/37)
-- [Validação no navegador](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/38)
+## Documentação relacionada
+- [Guia da API](Guia-da-API)
+- [Como executar](Como-executar)
+- [Validação](Valida%C3%A7%C3%A3o)
