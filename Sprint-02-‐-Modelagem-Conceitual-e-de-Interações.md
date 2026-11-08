@@ -1,3 +1,5 @@
+> Esta página registra uma etapa anterior do projeto. Ela preserva o trabalho acadêmico, mas suas descrições de funcionalidades não definem a entrega atual. Consulte a [página inicial](Home), o [escopo da entrega](Escopo-da-entrega) e os [requisitos e regras](Requisitos-e-regras).
+
 ## Objetivo
 
 A Sprint 02 teve como objetivo representar a estrutura e o comportamento do sistema a partir das funcionalidades e necessidades identificadas na Sprint 01.
