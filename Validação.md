@@ -117,6 +117,6 @@ Falhas 401/403/409 e 500 indicadas nos cenários foram provocadas para conferir 
 - Frontend: `node --test .\tests\auth.test.js` — **9 testes aprovados, 0 falhas**.
 - Sintaxe: `node --check .\auth.js` e `node --check .\script.js` — aprovadas.
 
-Nenhuma falha funcional ficou pendente nos cenários conferidos. Isso não é certificação de produção nem pesquisa de usabilidade. O H2 é temporário e os ajustes de código continuam locais no workspace, ainda sem commit/push.
+Nenhuma falha funcional ficou pendente nos cenários conferidos. Isso não é certificação de produção nem pesquisa de usabilidade. O H2 é temporário. Após a conferência local, foi confirmada a publicação do mesmo código: backend [3f8f26f](https://github.com/dieguinhodelrey/Clube-do-Livro/commit/3f8f26fdecc797cbe730c99e704f513f3b0a5b14) e frontend [66ea579](https://github.com/dieguinhodelrey/Clube-do-Livro/commit/66ea579988208120efcede7965e1a57980ef3e2d). Os HEADs locais coincidem com as duas branches remotas e os worktrees estão limpos.
 
 [Guia de uso](Guia-de-uso) · [Como executar](Como-executar) · [Escopo da entrega](Escopo-da-entrega)
