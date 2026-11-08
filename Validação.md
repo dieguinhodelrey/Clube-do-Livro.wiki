@@ -120,3 +120,10 @@ Falhas 401/403/409 e 500 indicadas nos cenários foram provocadas para conferir 
 Nenhuma falha funcional ficou pendente nos cenários conferidos. Isso não é certificação de produção nem pesquisa de usabilidade. O H2 é temporário. Após a conferência local, foi confirmada a publicação do mesmo código: backend [3f8f26f](https://github.com/dieguinhodelrey/Clube-do-Livro/commit/3f8f26fdecc797cbe730c99e704f513f3b0a5b14) e frontend [66ea579](https://github.com/dieguinhodelrey/Clube-do-Livro/commit/66ea579988208120efcede7965e1a57980ef3e2d). Os HEADs locais coincidem com as duas branches remotas e os worktrees estão limpos.
 
 [Guia de uso](Guia-de-uso) · [Como executar](Como-executar) · [Escopo da entrega](Escopo-da-entrega)
+
+
+### Encerramento do board
+
+Conferidos **49 cards em Concluído**, incluindo os 26 restaurados do arquivo, e nenhuma issue aberta. O arquivo exibiu “No archived items”. O workflow Auto-archive items está inativo: a edição apresentou “Save and turn on workflow” e foi descartada, sem ativação.
+
+O filtro antigo inválido `is:closed AND is:archived` foi removido da visão Planejamento. A visão padrão foi reaberta sem parâmetro de filtro e permaneceu sem restrição nem aviso de valor inválido; o layout de board foi preservado. Nenhum card foi arquivado durante a implementação e a validação.
