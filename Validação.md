@@ -16,4 +16,11 @@ Testes automatizados: 8 testes de sessão e estrutura das páginas passaram com 
 
 Antes das alterações, os 6 testes existentes do backend passaram com `.\mvnw.cmd test`. Isso não substitui os testes das regras das demais issues.
 
-A validação de listas pessoais, leituras, reações e demais fluxos será registrada após executar cada tarefa.
+## Listas pessoais — #25
+
+- Quatro testes de integração passaram em `FeedListsIntegrationTest`: isolamento por conta/status, identidade obtida da sessão, Feed coletivo preservado e autenticação obrigatória.
+- No navegador, Alice e Bruno viram somente suas leituras em Lendo e Lidos; o Feed mostrou as atividades das duas contas.
+- Acesso direto e recarregamento mantiveram a seção correta. Adicionar, concluir e excluir uma leitura mantiveram a lista selecionada.
+- Os oito testes de sessão continuaram passando.
+
+A validação das demais tarefas será adicionada após sua execução.
