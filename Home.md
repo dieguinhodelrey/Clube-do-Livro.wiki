@@ -24,7 +24,7 @@ Aplicativo para a comunidade acadêmica acompanhar e compartilhar leituras. Cada
 
 O [board do projeto](https://github.com/users/dieguinhodelrey/projects/2) acompanha as tarefas. Cada card passa por implementação e validação antes de ser concluído. **Cards concluídos permanecem visíveis e não devem ser arquivados.** As issues apontam para as páginas entregues, sem duplicar a documentação.
 
-A implementação validada está no workspace, nas branches separadas `backend` e `frontend`; a wiki já está publicada. Consulte a validação para o estado conferido e a distinção entre código local e publicado.
+O código validado está publicado nas branches separadas [backend](https://github.com/dieguinhodelrey/Clube-do-Livro/tree/backend) e [frontend](https://github.com/dieguinhodelrey/Clube-do-Livro/tree/frontend). A [validação](Validação) registra os cenários, resultados e versões conferidas.
 
 ## Limites da demonstração
 
