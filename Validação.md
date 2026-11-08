@@ -82,3 +82,41 @@ Oito novos cenários verificam autenticação e cookies em transações reais, c
 Quatro testes CORS passaram: métodos/cabeçalhos e credenciais nas duas origens padrão, autenticação/refresh/logout com respostas CORS, rejeição de origens não aprovadas e de método/cabeçalho não permitido. A configuração existente foi preservada, sem liberar *.
 
 No navegador real, tanto localhost:5500 quanto 127.0.0.1:5500 permitiram login, restauração após recarga, registro, PATCH com nota, DELETE e logout. Catálogo e leituras anteriores foram preservados; acesso protegido após logout voltou ao login. O guia [Como executar](Como-executar) explica portas, branches, servidor estático, cookies e FRONTEND_ORIGINS.
+
+
+## Conferência final integrada — #38
+
+Backend e frontend locais em execução, com duas contas novas (A e B) e um livro compartilhado. Conferência realizada em 08/11/2026 por automação do navegador, além dos testes automatizados.
+
+| Cenário | Resultado observado |
+|---|---|
+| Cadastro pelo celular | Conta A criada com nome de 100 caracteres. Confirmação diferente informa “As senhas não coincidem”; nenhum cadastro aceito nesse estado. |
+| Cadastro e entrada inválidos | E-mail já existente informa “E-mail já cadastrado”; corrigir permite criar B. Senha incorreta informa “E-mail ou senha inválidos”; a senha correta permite entrar. |
+| Sessão e acesso direto | Feed, Lendo e Lidos abertos diretamente restauraram a conta A. Antes da exclusão, mostraram 7, 0 e 1 cards, respectivamente. Depois de sair, abrir Lidos voltou à entrada. |
+| Registro e catálogo compartilhado | A registrou Lendo; B informou o mesmo título/autor com caixa diferente e espaços. Ambas receberam o mesmo bookId e o catálogo continuou com 4 livros, não 5. |
+| Listas e Feed | B viu somente sua leitura em Lendo. A viu somente sua leitura em Lidos. O Feed apresentou ambas, além das cinco atividades anteriores. |
+| Conclusão e avaliação | A concluiu com 3 estrelas, removeu a nota e depois alterou para 5. A seleção ainda não salva podia ser desfeita; após persistir Lido, Lendo ficou bloqueado. |
+| Repetição durante alteração | Dois cliques em Salvar enquanto a resposta estava retida geraram 1 PATCH; controles ficaram desabilitados e o formulário fechou após sucesso. |
+| Reações | B criou LIKE na atividade de A, repetiu para remover, escolheu DISLIKE e trocou para LIKE. Respostas mostraram contadores e escolha correspondentes. |
+| Propriedade | Card de A não ofereceu Ações para B. Tentativas diretas de PATCH e DELETE por B retornaram 403 e preservaram a atividade. |
+| Carregamento e falha de lista | Resposta retida mostrou “Carregando lendo...”. Um GET com 500 mostrou mensagem e Tentar novamente; nova tentativa recuperou a própria lista de B. |
+| Falha de reação | Dois cliques com resposta 500 geraram 1 POST. A mensagem apareceu e contadores anteriores permaneceram em 0/0. |
+| Cancelar exclusão | Cancelar gerou 0 DELETE e preservou a leitura de A. |
+| Falha e sucesso da exclusão | DELETE com 500 preservou o card e exibiu erro. Nova confirmação real removeu a leitura de A: lista própria vazia, Feed com 6 cards, catálogo com 4 livros e leitura de B ainda Lendo, sem nota. |
+| Desktop e mobile | Larguras 1440, 390 e 320 px, com 7 cards e conteúdo longo: nenhum card fora da tela, nenhuma imagem quebrada, sem rolagem horizontal e botões de reação de pelo menos 44 × 44 px. |
+
+### Falha encontrada e corrigida
+
+O nome de 100 caracteres transbordava o botão de perfil no desktop: o texto ia de −358,48 a 638,11 px, enquanto o botão ocupava 20 a 229 px. O CSS agora limita o texto, preserva o ícone e usa reticências. Repetindo o cenário, o texto ficou entre 63,61 e 216 px, dentro do botão, sem perder o nome armazenado. A navegação compacta continuou funcionando.
+
+Falhas 401/403/409 e 500 indicadas nos cenários foram provocadas para conferir tratamento de erros. Os 500 foram interceptações de navegador, não alterações dos dados do servidor. Cancelamento e exclusão real foram conferidos por contagem e consulta da API.
+
+### Suítes no estado final
+
+- Backend: ` .\mvnw.cmd test ` — **44 testes, 0 falhas, 0 erros e 0 ignorados; BUILD SUCCESS**. Inclui os seis testes anteriores e os quatro de CORS, agora executados juntos com a suíte inteira.
+- Frontend: `node --test .\tests\auth.test.js` — **9 testes aprovados, 0 falhas**.
+- Sintaxe: `node --check .\auth.js` e `node --check .\script.js` — aprovadas.
+
+Nenhuma falha funcional ficou pendente nos cenários conferidos. Isso não é certificação de produção nem pesquisa de usabilidade. O H2 é temporário e os ajustes de código continuam locais no workspace, ainda sem commit/push.
+
+[Guia de uso](Guia-de-uso) · [Como executar](Como-executar) · [Escopo da entrega](Escopo-da-entrega)
