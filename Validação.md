@@ -68,3 +68,10 @@ Nove testes Node passaram. Cinco cards foram comparados aos dados reais da API: 
 ## Consulta pública do catálogo — #35
 
 Dois testes cobrem catálogo vazio (200 com []) e preenchido com id/title/author, igual para Alice, Bruno e sem token. Os quatro testes de registro/reutilização também passaram. No navegador, GET /api/books sem credenciais retornou 200 com os três campos corretos. O contrato e o uso sem seletor foram publicados no [Guia da API](Guia-da-API).
+
+
+## Contratos da API — #37
+
+A suíte completa passou: **40 testes, zero falhas, zero erros e nenhum teste ignorado**. Inclui os seis testes originais e as coberturas de catálogo, Feed/listas, propriedade, conclusão, notas, exclusão e validação de entradas.
+
+Oito novos cenários verificam autenticação e cookies em transações reais, com contas independentes e removidas ao final: cadastro, duplicidade e entradas inválidas, login/me, credenciais incorretas, rotação/rejeição de refresh antigo, cookies ausentes/inválidos/expirados, logout e conta desabilitada. Três cenários cobrem inclusão/troca/remoção de reações, seleção por conta e exclusão com reações preservando outro registro e o catálogo. Os onze testes novos também passaram numa execução selecionada anterior.
