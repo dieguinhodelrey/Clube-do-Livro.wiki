@@ -1,21 +1,39 @@
 # Uni4Read
 
-Aplicativo de leitura para a comunidade acadêmica da Unisinos. Permite registrar leituras, acompanhar as listas pessoais Lendo e Lidos e interagir no Feed coletivo.
+Aplicativo para a comunidade acadêmica acompanhar e compartilhar leituras. Cada conta mantém suas listas **Lendo** e **Lidos**, enquanto o **Feed** reúne atividades da comunidade. Esta é a wiki oficial de `dieguinhodelrey/Clube-do-Livro`.
 
-## Documentação
-- [Histórias de usuário](Hist%C3%B3rias-de-usu%C3%A1rio) — o que as pessoas devem conseguir fazer no aplicativo.
+## Comece por aqui
 
-## Organização da entrega
-- [Board do projeto](https://github.com/users/dieguinhodelrey/projects/2)
-- [Escopo da entrega](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/40)
-- [Requisitos e regras](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/2)
-- [Guia de uso](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/41)
-- [Guia da API](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/29)
-- [Diagramas](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/42)
-- [Testes da API](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/37)
-- [Validação no navegador](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/38)
+- [Como executar](Como-executar) — iniciar backend/frontend, contas de demonstração e testes.
+- [Guia de uso](Guia-de-uso) — criar conta, registrar leituras, concluir, avaliar, reagir e excluir.
+- [Escopo da entrega](Escopo-da-entrega) — o que está disponível e o que não faz parte do MVP.
 
-Os links desta seção acompanham tarefas. As páginas correspondentes serão adicionadas à documentação conforme forem publicadas.
+## Entender o aplicativo
 
-## Demonstração
-O banco H2 é temporário: reiniciar o backend apaga os dados. Capas geradas e iniciais são usadas para representar livros e pessoas.
+| Página | O que você encontra |
+|---|---|
+| [Requisitos e regras](Requisitos-e-regras) | Comportamentos e limites que a entrega deve respeitar. |
+| [Histórias de usuário](Histórias-de-usuário) | O que as pessoas devem conseguir fazer. |
+| [Personas](Personas) | Perfis de trabalho, fonte e hipóteses de uso; não resultados de pesquisa. |
+| [Casos de uso](Casos-de-uso) | Atores e ações disponíveis, com diagrama e fonte editável. |
+| [Diagramas](Diagramas) | Estrutura de livro/leitura/reação e fluxos, com imagens e fontes Mermaid. |
+| [Guia da API](Guia-da-API) | Rotas, autenticação, pedidos, respostas e erros. |
+| [Validação](Validação) | Cenários conferidos, correções e resultados dos testes. |
+
+## Organização do trabalho
+
+O [board do projeto](https://github.com/users/dieguinhodelrey/projects/2) acompanha as tarefas. Cada card passa por implementação e validação antes de ser concluído. **Cards concluídos permanecem visíveis e não devem ser arquivados.** As issues apontam para as páginas entregues, sem duplicar a documentação.
+
+A implementação validada está no workspace, nas branches separadas `backend` e `frontend`; a wiki já está publicada. Consulte a validação para o estado conferido e a distinção entre código local e publicado.
+
+## Limites da demonstração
+
+O banco H2 é temporário: reiniciar o backend apaga os dados e recria as contas de demonstração. As capas são geradas e as pessoas são representadas por iniciais. Não há amizades, eventos ou edição/exclusão global de livros.
+
+## Registros das etapas anteriores
+
+Estas páginas preservam o trabalho acadêmico e a organização da equipe. Descrições antigas de funcionalidades não substituem o escopo e as regras atuais acima.
+
+- [Sprint 0 — equipe e planejamento inicial](Sprint-0)
+- [Sprint 01 — definição inicial do problema](Sprint-01-‐-Definição-do-Problema)
+- [Sprint 02 — modelagem conceitual anterior](Sprint-02-‐-Modelagem-Conceitual-e-de-Interações)
