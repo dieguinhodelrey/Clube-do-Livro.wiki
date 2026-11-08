@@ -70,7 +70,7 @@ As personas utilizadas como referência incluem:
 
 O artefato permite considerar diferentes perfis de estudantes, incluindo diferenças de idade, curso, modalidade de ensino, rotina profissional, familiaridade com tecnologia e formas de interação em ambientes digitais.
 
-[1.1 Personas — Wiki](https://github.com/dieguinhodelrey/Clube-do-Livro/wiki/1.1-Personas)
+[Personas — versão revisada](Personas)
 
 [Issue #15 — 1.1 Personas](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/15)
 
@@ -96,7 +96,7 @@ Entre elas estão:
 
 As jornadas permitem representar os principais caminhos percorridos pelos usuários e servem como base para a definição das User Stories.
 
-[1.2 Jornadas dos usuários — Wiki](https://github.com/dieguinhodelrey/Clube-do-Livro/wiki/1.2-Jornadas-dos-usu%C3%A1rios)
+A referência original de jornadas não tem página publicada. Os passos e fluxos da entrega estão no [Guia de uso](Guia-de-uso) e nos [Diagramas](Diagramas).
 
 [Issue #16 — 1.2 Jornadas dos usuários](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/16)
 
@@ -119,7 +119,7 @@ Entre as principais histórias identificadas estão:
 
 As histórias possuem critérios de aceitação que permitem definir de forma objetiva o comportamento esperado do sistema.
 
-[1.3 User Stories — Wiki](https://github.com/dieguinhodelrey/Clube-do-Livro/wiki/1.3-User-Stories)
+[Histórias de usuário — versão atual](Histórias-de-usuário)
 
 [Issue #17 — 1.3 User Stories](https://github.com/dieguinhodelrey/Clube-do-Livro/issues/17)
 
