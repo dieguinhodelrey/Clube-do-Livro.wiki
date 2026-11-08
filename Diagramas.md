@@ -1,6 +1,6 @@
 # Estrutura e fluxos do Uni4Read
 
-Os modelos abaixo representam a entrega atual, conferida com entidades, controllers e serviços. Os blocos Mermaid são as fontes editáveis das imagens renderizadas.
+Os modelos abaixo representam a entrega atual, conferida com entidades, controllers e serviços. Os blocos Mermaid são as fontes editáveis das imagens renderizadas. O controle de zoom do diagrama permite ampliar detalhes.
 
 ## Livro, leitura e reação
 
@@ -48,25 +48,25 @@ sequenceDiagram
   participant Tela as Interface
   participant API as Backend
   participant DB as H2
-  Leitor->>Tela: Informar título, autor e status
+  Leitor->>Tela: Informar título/autor<br/>e status
   Tela->>API: POST /api/books + JWT
   API->>API: Autenticar e validar dados
-  API->>DB: Buscar título/autor sem distinguir caixa
+  API->>DB: Buscar título/autor<br/>(ignorando caixa)
   alt Livro existente
     DB-->>API: Livro original
   else Livro novo
-    API->>DB: Salvar título/autor sem espaços nas extremidades
+    API->>DB: Salvar livro com<br/>título/autor normalizados
     DB-->>API: Livro criado
   end
   API-->>Tela: 201 + livro com id
-  Tela->>API: POST /api/feed (bookId, status) + JWT
-  API->>API: Usar proprietário do token e validar
+  Tela->>API: POST /api/feed + JWT<br/>bookId e status
+  API->>API: Validar e usar<br/>proprietário do JWT
   API->>DB: Criar leitura sem avaliação
   DB-->>API: Leitura
   API-->>Tela: 201 + atividade
-  Tela->>API: GET Feed ou lista pessoal atual
+  Tela->>API: GET Feed ou<br/>lista pessoal atual
   API-->>Tela: Atividades
-  Tela-->>Leitor: Fechar formulário e mostrar seção atual
+  Tela-->>Leitor: Fechar formulário<br/>Mostrar seção atual
 ```
 
 São duas requisições, não uma transação única. Se o livro foi criado e o registro da leitura falha, o livro permanece no catálogo. A interface mantém os campos e informa a falha; tentar novamente reutiliza o livro encontrado. Reutilização não sobrescreve título/autor do livro original.
@@ -120,22 +120,22 @@ sequenceDiagram
   participant API as Backend
   participant DB as H2
   Tela->>API: POST /api/auth/login
-  API->>DB: Conferir conta/senha e salvar hash do refresh
-  API-->>Tela: JWT + usuário + cookie HttpOnly
+  API->>DB: Conferir conta/senha<br/>Salvar hash do refresh
+  API-->>Tela: JWT + usuário<br/>Cookie HttpOnly
   Note over Tela: JWT fica em memória
-  Note over Tela,API: Após recarga ou primeiro 401
-  Tela->>API: POST /api/auth/refresh com cookie
-  API->>DB: Conferir validade e revogação
+  Note over Tela,API: Após recarga<br/>ou primeiro 401
+  Tela->>API: POST /api/auth/refresh<br/>Cookie de refresh
+  API->>DB: Conferir validade<br/>e revogação
   alt Refresh válido
-    API->>DB: Revogar antigo e salvar novo hash
-    API-->>Tela: Novo JWT/usuário e novo cookie
-    Tela->>API: Carregar página ou repetir pedido uma vez
+    API->>DB: Revogar antigo<br/>Salvar novo hash
+    API-->>Tela: Novo JWT/usuário<br/>Novo cookie
+    Tela->>API: Carregar página ou<br/>repetir pedido uma vez
   else Refresh inválido/expirado
-    API-->>Tela: 401 e limpeza dos cookies
+    API-->>Tela: 401<br/>Limpeza dos cookies
     Tela->>Tela: Mostrar entrada
   end
   Note over Tela,API: Logout
-  Tela->>API: POST /api/auth/logout com cookie
+  Tela->>API: POST /api/auth/logout<br/>Cookie de refresh
   API->>DB: Revogar refresh
   API-->>Tela: Limpar cookies
   Tela->>Tela: Limpar sessão em memória
